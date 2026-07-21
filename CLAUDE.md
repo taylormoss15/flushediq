@@ -2,7 +2,7 @@
 
 # Flushed IQ — quick orientation
 
-Golf swing–scoring app. Expo SDK 57 + expo-router + Reanimated 4. See `README.md`
+Golf swing–scoring app. Expo SDK 54 + expo-router + Reanimated 4. See `README.md`
 for the full map. Key facts:
 
 - **Design tokens live in `src/theme`.** All text goes through `<Txt>`; never

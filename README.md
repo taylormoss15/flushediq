@@ -9,7 +9,12 @@ the paywall are built, real, and navigable, running on a mock scoring engine.
 The one piece that is deliberately *stubbed* is the pose-detection + grading
 brain (see [The one seam that matters](#the-one-seam-that-matters)).
 
-Built with **Expo (SDK 57) + expo-router + React Native + Reanimated 4**.
+Built with **Expo (SDK 54) + expo-router + React Native + Reanimated 4**.
+
+> **Why SDK 54?** The public **Expo Go** app (what you scan the QR with) only
+> supports the latest *released* SDK, currently 54. Pinning the project to 54
+> means it runs in stock Expo Go on a phone with **zero** custom build. Bump the
+> whole dependency set together if/when you move to a dev build.
 
 ---
 

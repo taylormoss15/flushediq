@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
 
   // viewfinder
   finder: { flex: 1, backgroundColor: '#060A08' },
-  guideWrap: { ...StyleSheet.absoluteFill, alignItems: 'center', justifyContent: 'center' },
+  guideWrap: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   corner: { position: 'absolute', width: 34, height: 34, borderColor: palette.white + '55' },
   tl: { top: '22%', left: '14%', borderTopWidth: 3, borderLeftWidth: 3, borderTopLeftRadius: 6 },
   tr: { top: '22%', right: '14%', borderTopWidth: 3, borderRightWidth: 3, borderTopRightRadius: 6 },
